@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Snake Game</h1>
+    <div class="game-panel">
+      <canvas id="gameCanvas" width="480" height="480"></canvas>
+      <div class="info-panel">
+        <div class="stat">
+          <span>Level</span>
+          <strong id="levelDisplay">1</strong>
+        </div>
+        <div class="stat">
+          <span>Score</span>
+          <strong id="scoreDisplay">0</strong>
+        </div>
+        <div class="stat">
+          <span>Speed</span>
+          <strong id="speedDisplay">5</strong>
+        </div>
+        <button id="startButton">Start</button>
+        <button id="resetButton">Reset</button>
+      </div>
+    </div>
+    <section class="instructions">
+      <h2>How to play</h2>
+      <ul>
+        <li>Use the arrow keys or WASD to move the snake.</li>
+        <li>Collect food to grow and increase score.</li>
+        <li>Advance levels by eating enough food.</li>
+        <li>Each level increases speed and adds obstacles.</li>
+      </ul>
+    </section>
+    <section class="levels">
+      <h2>Levels</h2>
+      <ol>
+        <li>Level 1: Slow speed, no obstacles.</li>
+        <li>Level 2: Faster speed, one moving obstacle.</li>
+        <li>Level 3: Higher speed, multiple obstacles.</li>
+        <li>Level 4: Fastest speed and dense obstacles.</li>
+      </ol>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
